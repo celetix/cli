@@ -1,0 +1,10 @@
+/target
+/probe/target
+
+# Local enrollment credentials and runtime artifacts are never source files.
+state.json
+state.lock
+enrollment.lock
+revoked-*
+status.sock
+.celetix-state.json-*.tmp
