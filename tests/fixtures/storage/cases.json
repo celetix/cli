@@ -1,0 +1,835 @@
+[
+  {
+    "id": "ext4-partition",
+    "evidence": "synthetic",
+    "section": {
+      "observedAt": "100",
+      "lastSuccessAt": "100",
+      "quality": "complete",
+      "retained": false,
+      "issues": [],
+      "lastGood": {
+        "kind": "storageGraph",
+        "data": {
+          "scope": "apiVisible",
+          "devices": [
+            {
+              "name": "sda",
+              "kind": "block",
+              "capacityBytes": "1099511627776",
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "sda1",
+              "kind": "partition",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "fs",
+              "kind": "filesystem",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "filesystem",
+                    "filesystem": "ext4"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "mount:31",
+              "kind": "mount",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "mount",
+                    "mountId": 31,
+                    "parentMountId": 20,
+                    "readOnly": false,
+                    "filesystemReadOnly": false,
+                    "systemRoot": false,
+                    "subtree": false
+                  }
+                ]
+              }
+            }
+          ],
+          "relations": [
+            {
+              "api": "synthetic.contract",
+              "enumeration": "unknown",
+              "result": {
+                "quality": "complete",
+                "issues": [],
+                "data": [
+                  {
+                    "from": "sda1",
+                    "to": {
+                      "node": "sda",
+                      "identifiers": []
+                    },
+                    "relationship": "partitionOf",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "fs",
+                    "to": {
+                      "node": "sda1",
+                      "identifiers": []
+                    },
+                    "relationship": "filesystemOn",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "mount:31",
+                    "to": {
+                      "node": "fs",
+                      "identifiers": []
+                    },
+                    "relationship": "mountOf",
+                    "role": null,
+                    "range": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "xfs-raid-lvm",
+    "evidence": "synthetic",
+    "section": {
+      "observedAt": "100",
+      "lastSuccessAt": "100",
+      "quality": "complete",
+      "retained": false,
+      "issues": [],
+      "lastGood": {
+        "kind": "storageGraph",
+        "data": {
+          "scope": "apiVisible",
+          "devices": [
+            {
+              "name": "sda",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "sdb",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "md0",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "raid",
+                    "level": "raid1",
+                    "members": 2
+                  }
+                ]
+              }
+            },
+            {
+              "name": "pv",
+              "kind": "lvmPhysicalVolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "vg",
+              "kind": "lvmVolumeGroup",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "lv",
+              "kind": "lvmLogicalVolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "fs",
+              "kind": "filesystem",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "filesystem",
+                    "filesystem": "xfs"
+                  }
+                ]
+              }
+            }
+          ],
+          "relations": [
+            {
+              "api": "synthetic.contract",
+              "enumeration": "unknown",
+              "result": {
+                "quality": "complete",
+                "issues": [],
+                "data": [
+                  {
+                    "from": "md0",
+                    "to": {
+                      "node": "sda",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "md0",
+                    "to": {
+                      "node": "sdb",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "pv",
+                    "to": {
+                      "node": "md0",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "pv",
+                    "to": {
+                      "node": "vg",
+                      "identifiers": []
+                    },
+                    "relationship": "memberOf",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "lv",
+                    "to": {
+                      "node": "vg",
+                      "identifiers": []
+                    },
+                    "relationship": "memberOf",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "lv",
+                    "to": {
+                      "node": "pv",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "fs",
+                    "to": {
+                      "node": "lv",
+                      "identifiers": []
+                    },
+                    "relationship": "filesystemOn",
+                    "role": null,
+                    "range": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "shared-thin-pool",
+    "evidence": "synthetic",
+    "section": {
+      "observedAt": "100",
+      "lastSuccessAt": "100",
+      "quality": "complete",
+      "retained": false,
+      "issues": [],
+      "lastGood": {
+        "kind": "storageGraph",
+        "data": {
+          "scope": "apiVisible",
+          "devices": [
+            {
+              "name": "vg",
+              "kind": "lvmVolumeGroup",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "pool",
+              "kind": "lvmLogicalVolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "data",
+              "kind": "lvmLogicalVolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "meta",
+              "kind": "lvmLogicalVolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "a",
+              "kind": "lvmLogicalVolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "b",
+              "kind": "lvmLogicalVolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            }
+          ],
+          "relations": [
+            {
+              "api": "synthetic.contract",
+              "enumeration": "unknown",
+              "result": {
+                "quality": "complete",
+                "issues": [],
+                "data": [
+                  {
+                    "from": "a",
+                    "to": {
+                      "node": "pool",
+                      "identifiers": []
+                    },
+                    "relationship": "allocatesFrom",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "b",
+                    "to": {
+                      "node": "pool",
+                      "identifiers": []
+                    },
+                    "relationship": "allocatesFrom",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "pool",
+                    "to": {
+                      "node": "data",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": "data",
+                    "range": null
+                  },
+                  {
+                    "from": "pool",
+                    "to": {
+                      "node": "meta",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": "metadata",
+                    "range": null
+                  },
+                  {
+                    "from": "pool",
+                    "to": {
+                      "node": "vg",
+                      "identifiers": []
+                    },
+                    "relationship": "memberOf",
+                    "role": null,
+                    "range": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "multipath-and-crypt",
+    "evidence": "synthetic",
+    "section": {
+      "observedAt": "100",
+      "lastSuccessAt": "100",
+      "quality": "complete",
+      "retained": false,
+      "issues": [],
+      "lastGood": {
+        "kind": "storageGraph",
+        "data": {
+          "scope": "apiVisible",
+          "devices": [
+            {
+              "name": "sda",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "sdb",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "mpath",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "deviceMapper",
+                    "targets": [
+                      "multipath"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "name": "crypt",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "deviceMapper",
+                    "targets": [
+                      "crypt"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "relations": [
+            {
+              "api": "synthetic.contract",
+              "enumeration": "unknown",
+              "result": {
+                "quality": "complete",
+                "issues": [],
+                "data": [
+                  {
+                    "from": "mpath",
+                    "to": {
+                      "node": "sda",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "mpath",
+                    "to": {
+                      "node": "sdb",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "crypt",
+                    "to": {
+                      "node": "mpath",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "zfs-structure-not-enabled-for-offers",
+    "evidence": "synthetic",
+    "section": {
+      "observedAt": "100",
+      "lastSuccessAt": "100",
+      "quality": "complete",
+      "retained": false,
+      "issues": [],
+      "lastGood": {
+        "kind": "storageGraph",
+        "data": {
+          "scope": "apiVisible",
+          "devices": [
+            {
+              "name": "disk",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "pool",
+              "kind": "zfsPool",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "zfsPool",
+                    "guid": "9007199254740993"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "vdev",
+              "kind": "zfsVdev",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "root",
+              "kind": "zfsDataset",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "child",
+              "kind": "zfsDataset",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            }
+          ],
+          "relations": [
+            {
+              "api": "synthetic.contract",
+              "enumeration": "unknown",
+              "result": {
+                "quality": "complete",
+                "issues": [],
+                "data": [
+                  {
+                    "from": "pool",
+                    "to": {
+                      "node": "vdev",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "vdev",
+                    "to": {
+                      "node": "disk",
+                      "identifiers": []
+                    },
+                    "relationship": "backedBy",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "root",
+                    "to": {
+                      "node": "pool",
+                      "identifiers": []
+                    },
+                    "relationship": "allocatesFrom",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "child",
+                    "to": {
+                      "node": "pool",
+                      "identifiers": []
+                    },
+                    "relationship": "allocatesFrom",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "child",
+                    "to": {
+                      "node": "root",
+                      "identifiers": []
+                    },
+                    "relationship": "namespaceParent",
+                    "role": null,
+                    "range": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "btrfs-representation-only",
+    "evidence": "synthetic",
+    "section": {
+      "observedAt": "100",
+      "lastSuccessAt": "100",
+      "quality": "complete",
+      "retained": false,
+      "issues": [],
+      "lastGood": {
+        "kind": "storageGraph",
+        "data": {
+          "scope": "apiVisible",
+          "devices": [
+            {
+              "name": "sda",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "sdb",
+              "kind": "block",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": []
+              }
+            },
+            {
+              "name": "fs",
+              "kind": "filesystem",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "filesystem",
+                    "filesystem": "btrfs"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "subvolume",
+              "kind": "btrfsSubvolume",
+              "capacityBytes": null,
+              "filesystemMounts": [],
+              "topology": {
+                "identifiers": [],
+                "aliases": [],
+                "facts": [
+                  {
+                    "kind": "btrfsSubvolume",
+                    "filesystemUuid": "synthetic",
+                    "subvolumeId": "256",
+                    "uuid": null
+                  }
+                ]
+              }
+            }
+          ],
+          "relations": [
+            {
+              "api": "synthetic.contract",
+              "enumeration": "unknown",
+              "result": {
+                "quality": "complete",
+                "issues": [],
+                "data": [
+                  {
+                    "from": "fs",
+                    "to": {
+                      "node": "sda",
+                      "identifiers": []
+                    },
+                    "relationship": "filesystemOn",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "fs",
+                    "to": {
+                      "node": "sdb",
+                      "identifiers": []
+                    },
+                    "relationship": "filesystemOn",
+                    "role": null,
+                    "range": null
+                  },
+                  {
+                    "from": "subvolume",
+                    "to": {
+                      "node": "fs",
+                      "identifiers": []
+                    },
+                    "relationship": "allocatesFrom",
+                    "role": null,
+                    "range": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]
