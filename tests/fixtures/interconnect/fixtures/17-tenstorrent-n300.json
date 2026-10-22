@@ -1,0 +1,370 @@
+{
+  "id": "17-tenstorrent-n300",
+  "title": "Tenstorrent official N300 topology fixture",
+  "evidence": {
+    "kind": "vendorFixture",
+    "references": [
+      "evidence/tt-n300.yaml",
+      "https://github.com/tenstorrent/tt-umd/blob/main/tests/cluster_descriptor_examples/wormhole_N300.yaml"
+    ],
+    "notes": [
+      "Vendor test fixture, not our measurement. PCI index 0 is not a BDF. Do not run UMD initialization/retraining as an assumed read-only collector."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "tenstorrent": {
+        "scope": {
+          "kind": "apiVisible",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "board0",
+                "kind": "board",
+                "vendor": "tenstorrent",
+                "name": "n300",
+                "identifiers": [
+                  {
+                    "namespace": "tt.boardId",
+                    "value": "72058994491072686",
+                    "scope": "report"
+                  }
+                ],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "chip0",
+                "kind": "compute",
+                "vendor": "tenstorrent",
+                "name": null,
+                "identifiers": [
+                  {
+                    "namespace": "tt.pcieIndex",
+                    "value": "0",
+                    "scope": "report"
+                  }
+                ],
+                "parent": {
+                  "kind": "device",
+                  "source": "tenstorrent",
+                  "id": "board0"
+                },
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [
+                  {
+                    "namespace": "tt.chipsWithMmio",
+                    "value": true
+                  }
+                ],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "chip1",
+                "kind": "compute",
+                "vendor": "tenstorrent",
+                "name": null,
+                "identifiers": [],
+                "parent": {
+                  "kind": "device",
+                  "source": "tenstorrent",
+                  "id": "board0"
+                },
+                "pciAddresses": [],
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [
+                  {
+                    "namespace": "tt.chipsWithMmio",
+                    "value": false
+                  }
+                ],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "TT UMD cluster descriptor",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "tenstorrent",
+                    "id": "chip0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "tenstorrent",
+                    "id": "chip1"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "id": "chip0/eth/8",
+                      "technology": "ethernet",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": null,
+                      "rates": []
+                    },
+                    {
+                      "id": "chip1/eth/0",
+                      "technology": "ethernet",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": null,
+                      "rates": []
+                    },
+                    {
+                      "id": "chip0/eth/9",
+                      "technology": "ethernet",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": null,
+                      "rates": []
+                    },
+                    {
+                      "id": "chip1/eth/1",
+                      "technology": "ethernet",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "tenstorrent",
+                          "id": "chip0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "tt.ethernetChannel",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": null,
+                      "rates": []
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "peers": [],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "offerId": 48369187,
+  "machineId": 31459,
+  "instanceId": 57164503,
+  "gpuCount": 4,
+  "gpuName": "Titan Xp",
+  "elapsedSeconds": 69.6,
+  "advertisedHourlyUsd": 0.2688888888888889,
+  "advertisedEightMinuteEstimateUsd": 0.03603703703703704,
+  "experimentVerifiedAbsent": true,
+  "remainingInstanceCount": 0,
+  "creditDecreaseObservedUsd": 0.00012170992999926966,
+  "billingCaveat": "Observed credit delta, not guaranteed final billing; no top-up performed.",
+  "verifiedAt": "1792648142"
+}

@@ -1,0 +1,74 @@
+
+=== ASSIGNED GPUS ===
+0, GPU-7e6c7f71-8fd6-04b0-2ba7-2cfee8e5c6af, NVIDIA TITAN Xp, 00000000:05:00.0
+1, GPU-213b600e-10df-52f9-19db-99d5b8b6f629, NVIDIA TITAN Xp, 00000000:06:00.0
+2, GPU-1280d14f-6e51-8293-0c86-d20deedd5213, NVIDIA TITAN Xp, 00000000:0A:00.0
+3, GPU-1aa0dae9-fcfb-4049-dfea-635556645c1f, NVIDIA TITAN Xp, 00000000:0B:00.0
+=== TOPOLOGY ===
+	[4mGPU0	GPU1	GPU2	GPU3	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	PHB	PHB	0-23	0		N/A
+GPU1	PIX	 X 	PHB	PHB	0-23	0		N/A
+GPU2	PHB	PHB	 X 	PIX	0-23	0		N/A
+GPU3	PHB	PHB	PIX	 X 	0-23	0		N/A
+Legend:
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+=== P2P READ ===
+ 	[4mGPU0	GPU1	GPU2	GPU3	[0m
+ GPU0	X	OK	OK	OK	
+ GPU1	OK	X	OK	OK	
+ GPU2	OK	OK	X	OK	
+ GPU3	OK	OK	OK	X	
+Legend:
+  X    = Self
+  OK   = Status Ok
+  CNS  = Chipset not supported
+  GNS  = GPU not supported
+  TNS  = Topology not supported
+  NS   = Not supported
+  U    = Unknown
+=== P2P WRITE ===
+ 	[4mGPU0	GPU1	GPU2	GPU3	[0m
+ GPU0	X	OK	OK	OK	
+ GPU1	OK	X	OK	OK	
+ GPU2	OK	OK	X	OK	
+ GPU3	OK	OK	OK	X	
+Legend:
+  X    = Self
+  OK   = Status Ok
+  CNS  = Chipset not supported
+  GNS  = GPU not supported
+  TNS  = Topology not supported
+  NS   = Not supported
+  U    = Unknown
+=== NVLINK ===
+=== PCI ANCESTORS ===
+PCI	0000:05:00.0	/sys/devices/pci0000:00/0000:00:03.0/0000:03:00.0/0000:04:10.0/0000:05:00.0	0x030000	0	8.0 GT/s PCIe	16	2.5 GT/s PCIe	16	active
+PORT	0000:05:00.0	?	?
+PCI	0000:04:10.0	/sys/devices/pci0000:00/0000:00:03.0/0000:03:00.0/0000:04:10.0	0x060400	0	8.0 GT/s PCIe	16	2.5 GT/s PCIe	16	active
+PORT	0000:04:10.0	?	?
+PCI	0000:03:00.0	/sys/devices/pci0000:00/0000:00:03.0/0000:03:00.0	0x060400	0	8.0 GT/s PCIe	16	8.0 GT/s PCIe	16	active
+PORT	0000:03:00.0	?	?
+PCI	0000:00:03.0	/sys/devices/pci0000:00/0000:00:03.0	0x060400	0	8.0 GT/s PCIe	16	8.0 GT/s PCIe	16	active
+PORT	0000:00:03.0	?	?
+PCI	0000:06:00.0	/sys/devices/pci0000:00/0000:00:03.0/0000:03:00.0/0000:04:09.0/0000:06:00.0	0x030000	0	8.0 GT/s PCIe	16	2.5 GT/s PCIe	8	active
+PORT	0000:06:00.0	?	?
+PCI	0000:04:09.0	/sys/devices/pci0000:00/0000:00:03.0/0000:03:00.0/0000:04:09.0	0x060400	0	8.0 GT/s PCIe	8	2.5 GT/s PCIe	8	active
+PORT	0000:04:09.0	?	?
+PCI	0000:0a:00.0	/sys/devices/pci0000:00/0000:00:02.0/0000:08:00.0/0000:09:10.0/0000:0a:00.0	0x030000	0	8.0 GT/s PCIe	16	2.5 GT/s PCIe	8	active
+PORT	0000:0a:00.0	?	?
+PCI	0000:09:10.0	/sys/devices/pci0000:00/0000:00:02.0/0000:08:00.0/0000:09:10.0	0x060400	0	8.0 GT/s PCIe	8	2.5 GT/s PCIe	8	active
+PORT	0000:09:10.0	?	?
+PCI	0000:08:00.0	/sys/devices/pci0000:00/0000:00:02.0/0000:08:00.0	0x060400	0	8.0 GT/s PCIe	16	8.0 GT/s PCIe	16	active
+PORT	0000:08:00.0	?	?
+PCI	0000:00:02.0	/sys/devices/pci0000:00/0000:00:02.0	0x060400	0	8.0 GT/s PCIe	16	8.0 GT/s PCIe	16	active
+PORT	0000:00:02.0	?	?
+PCI	0000:0b:00.0	/sys/devices/pci0000:00/0000:00:02.0/0000:08:00.0/0000:09:11.0/0000:0b:00.0	0x030000	0	8.0 GT/s PCIe	16	2.5 GT/s PCIe	8	active
+PORT	0000:0b:00.0	?	?
+PCI	0000:09:11.0	/sys/devices/pci0000:00/0000:00:02.0/0000:08:00.0/0000:09:11.0	0x060400	0	8.0 GT/s PCIe	8	2.5 GT/s PCIe	8	active
+PORT	0000:09:11.0	?	?

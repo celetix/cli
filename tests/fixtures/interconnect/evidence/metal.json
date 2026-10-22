@@ -1,0 +1,15 @@
+{
+  "api" : "Metal.MTLDevice",
+  "devices" : [
+    {
+      "hasUnifiedMemory" : true,
+      "isRemovable" : false,
+      "maxBufferLength" : "20100448256",
+      "name" : "Apple M5",
+      "recommendedMaxWorkingSetSize" : "26800603136",
+      "registryId" : "4294968463"
+    }
+  ],
+  "observedAt" : "1792646685",
+  "physicalMemoryBytes" : "34359738368"
+}

@@ -1,0 +1,1168 @@
+{
+  "id": "02-archived-a100-nv12",
+  "title": "Archived Vast: A100 pair, NV12 without remote port capture",
+  "evidence": {
+    "kind": "archivedMeasurement",
+    "references": [
+      "evidence/vast-a100.txt"
+    ],
+    "notes": [
+      "Only observed fields are populated. GPU indices are report references, not durable identity.",
+      "Time is the archived local probe start, not a per-getter hardware timestamp. No throughput/guest isolation test.",
+      "Only assigned GPUs and their ancestors were queried; not a full-host inventory or isolation qualification."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "nvidia": {
+        "scope": {
+          "kind": "selectedDevices",
+          "targets": [
+            {
+              "kind": "device",
+              "source": "nvidia",
+              "id": "g0"
+            },
+            {
+              "kind": "device",
+              "source": "nvidia",
+              "id": "g1"
+            }
+          ]
+        },
+        "observedAt": "1792421360",
+        "lastSuccessAt": "1792421360",
+        "retained": false,
+        "quality": "partial",
+        "issues": [
+          {
+            "field": "links",
+            "code": "nested_query_partial"
+          }
+        ],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "NVIDIA A100 80GB PCIe",
+                "identifiers": [
+                  {
+                    "namespace": "nvml.uuid",
+                    "value": "GPU-8e05ade8-a8b2-f78e-397e-62616bb5e662",
+                    "scope": "device"
+                  }
+                ],
+                "parent": null,
+                "pciAddresses": [
+                  "0001:00:00.0"
+                ],
+                "hostNumaNodes": [
+                  0
+                ],
+                "cpuAffinity": "0-23",
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g1",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "NVIDIA A100 80GB PCIe",
+                "identifiers": [
+                  {
+                    "namespace": "nvml.uuid",
+                    "value": "GPU-153db28e-88bb-bdbc-cb28-ffb53c3c813f",
+                    "scope": "device"
+                  }
+                ],
+                "parent": null,
+                "pciAddresses": [
+                  "0002:00:00.0"
+                ],
+                "hostNumaNodes": [
+                  1
+                ],
+                "cpuAffinity": "24-47",
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "nvidia-smi nvlink -s",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g1"
+                  }
+                ],
+                "enumeration": "unknown",
+                "result": {
+                  "quality": "partial",
+                  "data": [
+                    {
+                      "id": "g0/nvlink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/6",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/7",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/8",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/9",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/10",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g0/nvlink/11",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/6",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/7",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/8",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/9",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/10",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "g1/nvlink/11",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvidia-smi.nvlink-status",
+                        "value": "25 GB/s"
+                      },
+                      "rates": [
+                        {
+                          "value": "25000000000",
+                          "unit": "bytesPerSecond",
+                          "direction": "unspecified",
+                          "kind": "reported",
+                          "scope": "localPort"
+                        }
+                      ]
+                    }
+                  ],
+                  "issues": [
+                    {
+                      "field": "remote",
+                      "code": "remote_ports_not_captured"
+                    },
+                    {
+                      "field": "enumeration",
+                      "code": "absence_not_proven_by_empty_stdout"
+                    }
+                  ]
+                }
+              }
+            ],
+            "peers": [
+              {
+                "api": "nvidia-smi topo -m / -p2p r / -p2p w",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g1"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvidia-smi.topo-p2p",
+                          "value": "OK"
+                        }
+                      },
+                      "write": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvidia-smi.topo-p2p",
+                          "value": "OK"
+                        }
+                      },
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV12"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvidia-smi.topo-p2p",
+                          "value": "OK"
+                        }
+                      },
+                      "write": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvidia-smi.topo-p2p",
+                          "value": "OK"
+                        }
+                      },
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV12"
+                      },
+                      "distance": null
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      },
+      "pci": {
+        "scope": {
+          "kind": "unknown",
+          "targets": []
+        },
+        "observedAt": "1792421360",
+        "lastSuccessAt": null,
+        "retained": false,
+        "quality": "unavailable",
+        "issues": [
+          {
+            "field": "pci",
+            "code": "not_captured"
+          }
+        ],
+        "lastGood": null
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

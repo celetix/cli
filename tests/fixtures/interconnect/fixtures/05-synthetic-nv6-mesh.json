@@ -1,0 +1,3522 @@
+{
+  "id": "05-synthetic-nv6-mesh",
+  "title": "Synthetic: four-way NV6 physical mesh",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [
+      "NVIDIA NVML scoped remote-link fields"
+    ],
+    "notes": [
+      "All identities, states and port mappings synthetic."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "nvidia": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g1",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g2",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g3",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "NVML scoped fields",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g1"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g2"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g3"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "id": "g0/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/6",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/7",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/8",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/9",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/10",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/11",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/12",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/13",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/14",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/15",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/16",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/17",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/6",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/11",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/7",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/10",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/8",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/9",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/9",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/8",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/10",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/7",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/11",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/6",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/12",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/11",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "11"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/13",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/10",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "10"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/14",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/9",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "9"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/15",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/8",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "8"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/16",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/7",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "7"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/17",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/6",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "6"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/12",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/17",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/13",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/16",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/14",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/15",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/15",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/14",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "14"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "15"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/16",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/13",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "13"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "16"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/17",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/12",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "12"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "17"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "peers": [
+              {
+                "api": "NVML nvlink P2P capability",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g1"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g2"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g3"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": "nvLink",
+                      "access": {
+                        "status": "supported",
+                        "reported": {
+                          "namespace": "nvml.p2pStatus",
+                          "value": 0
+                        }
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": null,
+                      "distance": null
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

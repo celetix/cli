@@ -1,0 +1,1645 @@
+{
+  "id": "04-published-h200-islands",
+  "title": "Published H200: two NV6 four-GPU islands",
+  "evidence": {
+    "kind": "publishedReport",
+    "references": [
+      "https://github.com/vllm-project/vllm/issues/48823",
+      "evidence/h200-published.txt"
+    ],
+    "notes": [
+      "Published topology matrix, not our measurement. No UUIDs, ports, bandwidth or P2P capabilities inferred."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "nvidia": {
+        "scope": {
+          "kind": "apiVisible",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g1",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g2",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g3",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g4",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g5",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g6",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g7",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": "H200 (published report)",
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [],
+            "peers": [
+              {
+                "api": "published nvidia-smi topo -m",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g1"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g2"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g3"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g4"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g5"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g6"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g7"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "PHB"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g4"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g5"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g7"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g6"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "nvidia-smi.topo",
+                        "value": "NV6"
+                      },
+                      "distance": null
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

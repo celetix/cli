@@ -1,0 +1,1189 @@
+{
+  "id": "08-synthetic-switch-trunks",
+  "title": "Synthetic: GUID switches and explicit trunks",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [],
+    "notes": []
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "nvidia": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g1",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g2",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g3",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "NVML scoped fields",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g1"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g2"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g3"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "id": "g0/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g0/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g1/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g2/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "g3/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvml.linkState",
+                        "value": 1
+                      },
+                      "rates": []
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "peers": [],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      },
+      "nvidiaSwitch": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "s0",
+                "kind": "switch",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [
+                  {
+                    "namespace": "nvsdm.guid",
+                    "value": "0x0000000000001000",
+                    "scope": "device"
+                  }
+                ],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "s1",
+                "kind": "switch",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [
+                  {
+                    "namespace": "nvsdm.guid",
+                    "value": "0x0000000000001001",
+                    "scope": "device"
+                  }
+                ],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "NVSDM port remote/device GUID queries",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidiaSwitch",
+                    "id": "s0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidiaSwitch",
+                    "id": "s1"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "id": "s0/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s0/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s0/nvLink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s0/nvLink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s1/nvLink/1",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s1/nvLink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g2"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s1/nvLink/3",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "3"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s1/nvLink/2",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "2"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g3"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "1"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s0/nvLink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s1/nvLink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s0/nvLink/5",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    },
+                    {
+                      "id": "s1/nvLink/4",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s1"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "4"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidiaSwitch",
+                          "id": "s0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvsdm.portNumber",
+                          "value": "5"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": {
+                        "namespace": "nvsdm.portState",
+                        "value": 4
+                      },
+                      "rates": []
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "peers": [],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "07-partial-switch-discovery",
+  "title": "Synthetic: GPU-side switch visible, switch API unavailable",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [],
+    "notes": []
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "nvidia": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "partial",
+        "issues": [
+          {
+            "field": "links",
+            "code": "nested_query_partial"
+          }
+        ],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:20:00.0"
+                ],
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "NVML remote PCI/type",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  }
+                ],
+                "enumeration": "partial",
+                "result": {
+                  "quality": "partial",
+                  "data": [
+                    {
+                      "id": "g0/nvlink/0",
+                      "technology": "nvLink",
+                      "scope": "port",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": {
+                          "namespace": "nvml.linkIndex",
+                          "value": "0"
+                        },
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": null,
+                        "identifiers": [
+                          {
+                            "namespace": "nvml.remotePciAddress",
+                            "value": "0000:60:00.0",
+                            "scope": "boot"
+                          }
+                        ],
+                        "port": null,
+                        "reportedType": {
+                          "namespace": "nvml.remoteDeviceType",
+                          "value": 2
+                        },
+                        "scope": "unknown"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": null,
+                      "state": null,
+                      "rates": []
+                    }
+                  ],
+                  "issues": [
+                    {
+                      "field": "remote.port",
+                      "code": "not_supported"
+                    }
+                  ]
+                }
+              }
+            ],
+            "peers": [],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      },
+      "nvidiaSwitch": {
+        "scope": {
+          "kind": "unknown",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": null,
+        "retained": false,
+        "quality": "unavailable",
+        "issues": [
+          {
+            "field": "collector",
+            "code": "switch_api_unavailable"
+          }
+        ],
+        "lastGood": null
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

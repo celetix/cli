@@ -1,0 +1,211 @@
+{
+  "id": "19-grace-c2c-partial",
+  "title": "Synthetic Grace-style C2C: known bundle, unresolved CPU endpoint",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [
+      "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html",
+      "https://github.com/NVIDIA/go-nvml/blob/main/pkg/nvml/nvml.h",
+      "evidence/nvml-c2c-fields.txt"
+    ],
+    "notes": [
+      "Synthetic NVML field-170 count, not a claimed SKU link count or live C2C port/CPU mapping getter. No 900 GB/s per GPU is fabricated."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "nvidia": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "partial",
+        "issues": [
+          {
+            "field": "links",
+            "code": "nested_query_partial"
+          }
+        ],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "nvmlDeviceGetFieldValues: NVML_FI_DEV_C2C_LINK_COUNT (170)",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  }
+                ],
+                "enumeration": "unknown",
+                "result": {
+                  "quality": "partial",
+                  "data": [
+                    {
+                      "id": "g0/c2c",
+                      "technology": "nvLinkC2c",
+                      "scope": "bundle",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": null,
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": null,
+                      "version": null,
+                      "reportedLinkCount": 2,
+                      "reportedHopCount": null,
+                      "state": null,
+                      "rates": []
+                    }
+                  ],
+                  "issues": [
+                    {
+                      "field": "remote",
+                      "code": "cpu_endpoint_not_resolved"
+                    }
+                  ]
+                }
+              }
+            ],
+            "peers": [],
+            "memoryRelations": [
+              {
+                "api": "synthetic memory association",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "device": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "domain": {
+                        "kind": "memory",
+                        "id": "gpu-hbm"
+                      },
+                      "relationship": "dedicated",
+                      "reportedBytes": null
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      },
+      "memory": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "memory",
+          "data": {
+            "osTotalBytes": null,
+            "cgroupLimitBytes": null,
+            "hugePageBytes": null,
+            "dimms": [],
+            "eccControllers": [],
+            "domains": [
+              {
+                "id": "cpu-lpddr",
+                "physicalBytes": null,
+                "kind": "lpddr",
+                "reportedBytes": null,
+                "consumers": [],
+                "relationship": "unresolved",
+                "enforcement": "unknown"
+              },
+              {
+                "id": "gpu-hbm",
+                "physicalBytes": null,
+                "kind": "hbm",
+                "reportedBytes": null,
+                "consumers": [],
+                "relationship": "unresolved",
+                "enforcement": "unknown"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

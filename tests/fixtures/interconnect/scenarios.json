@@ -1,0 +1,162 @@
+[
+  {
+    "id": "01-live-pcie-titan-xp",
+    "title": "Vast: 4\u00d7TITAN Xp, visible shared ancestors, unknown port types",
+    "evidence": "liveMeasurement",
+    "file": "fixtures/01-live-pcie-titan-xp.json",
+    "diagram": "GPU0/1 \u2192 04:10.0 / 04:09.0 \u2192 03:00.0 \u2192 00:03.0\nGPU2/3 \u2192 09:10.0 / 09:11.0 \u2192 08:00.0 \u2192 00:02.0",
+    "check": "12 PCI functions; GPU negotiated widths 16/8/8/8. Port types unknown: structural offer gate blocks."
+  },
+  {
+    "id": "02-archived-a100-nv12",
+    "title": "Archived Vast: A100 pair, NV12 without remote port capture",
+    "evidence": "archivedMeasurement",
+    "file": "fixtures/02-archived-a100-nv12.json",
+    "diagram": "GPU0 \u21c4 NV12 \u21c4 GPU1\n24 local port observations; no observed remote port mapping",
+    "check": "Do not invent 12 matched physical edges from the peer matrix."
+  },
+  {
+    "id": "03-archived-3090-islands",
+    "title": "Archived Vast: four RTX 3090, two NV4 islands",
+    "evidence": "archivedMeasurement",
+    "file": "fixtures/03-archived-3090-islands.json",
+    "diagram": "GPU0 \u21c4 NV4 \u21c4 GPU3     GPU1 \u21c4 NV4 \u21c4 GPU2",
+    "check": "Generic read/write support differs across islands; no fabricated PCI-specific getter result."
+  },
+  {
+    "id": "04-published-h200-islands",
+    "title": "Published H200: two NV6 four-GPU islands",
+    "evidence": "publishedReport",
+    "file": "fixtures/04-published-h200-islands.json",
+    "diagram": "{GPU0,1,2,3}: all-pair NV6\n{GPU4,5,6,7}: all-pair NV6\nAcross islands: PHB",
+    "check": "Port graph remains empty; relation matrix is preserved exactly."
+  },
+  {
+    "id": "05-synthetic-nv6-mesh",
+    "title": "Synthetic: four-way NV6 physical mesh",
+    "evidence": "synthetic",
+    "file": "fixtures/05-synthetic-nv6-mesh.json",
+    "diagram": "4 GPUs, every pair has 6 direct links",
+    "check": "72 observations resolve to 36 physical edges. Preserve full topology even if allocation matches a switched fabric."
+  },
+  {
+    "id": "06-synthetic-nvswitch-eight",
+    "title": "Synthetic: 8 GPUs / 4 switches, FM partitions",
+    "evidence": "synthetic",
+    "file": "fixtures/06-synthetic-nvswitch-eight.json",
+    "diagram": "8 GPUs \u2500\u2500 NVLink \u2500\u2500 4 NVSwitches\nFM supports overlapping 8/4/2-GPU subsets",
+    "check": "144 physical edges, not 288. Switch and FM source sections remain independently bounded."
+  },
+  {
+    "id": "07-partial-switch-discovery",
+    "title": "Synthetic: GPU-side switch visible, switch API unavailable",
+    "evidence": "synthetic",
+    "file": "fixtures/07-partial-switch-discovery.json",
+    "diagram": "GPU0 \u2192 reported switch BDF\nSwitch node/remote port unresolved",
+    "check": "Do not fabricate a switch inventory record or claim zero switches."
+  },
+  {
+    "id": "08-synthetic-switch-trunks",
+    "title": "Synthetic: GUID switches and explicit trunks",
+    "evidence": "synthetic",
+    "file": "fixtures/08-synthetic-switch-trunks.json",
+    "diagram": "GPU0/1 \u2500 switch GUID A \u2550\u2550 2 trunks \u2550\u2550 switch GUID B \u2500 GPU2/3",
+    "check": "Switch PCI BDFs unknown; graph survives GUID addressing without a fabricated host-wide bandwidth bucket."
+  },
+  {
+    "id": "09-pcie-separate-roots",
+    "title": "Synthetic: two GPUs, independent PCIe root links",
+    "evidence": "synthetic",
+    "file": "fixtures/09-pcie-separate-roots.json",
+    "diagram": "Root0 \u2550 x16 \u2550 GPU0\nRoot1 \u2550 x16 \u2550 GPU1",
+    "check": "No shared PCIe physical edge; this does not prove independent CPU/memory bandwidth."
+  },
+  {
+    "id": "10-pcie-shared-uplink",
+    "title": "Synthetic: four GPUs share one PCIe uplink",
+    "evidence": "synthetic",
+    "file": "fixtures/10-pcie-shared-uplink.json",
+    "diagram": "CPU/root \u2550 x16 \u2550 upstream \u2192 4 downstream ports \u2550 4 GPUs",
+    "check": "Count 5 physical links, not 9. The four internal upstream\u2192downstream parent relations have no invented link capacity."
+  },
+  {
+    "id": "11-pcie-gpu-nic-nvme",
+    "title": "Synthetic: GPUs, NIC and NVMe share uplink",
+    "evidence": "synthetic",
+    "file": "fixtures/11-pcie-gpu-nic-nvme.json",
+    "diagram": "Shared upstream \u2192 GPU0, GPU1, NIC, NVMe",
+    "check": "NIC/NVMe remain PCI facts, not duplicate GPU Device records; no GPU\u2194NIC direct-access capability invented."
+  },
+  {
+    "id": "12-amd-xgmi-and-modes",
+    "title": "Synthetic AMD: device-pair xGMI facts and independent partition modes",
+    "evidence": "synthetic",
+    "file": "fixtures/12-amd-xgmi-and-modes.json",
+    "diagram": "GPU0 \u21c4 reported xGMI, 1 hop \u21c4 GPU1",
+    "check": "Do not turn pair-level topology into physical port edges or assume every compute/memory mode combination is valid."
+  },
+  {
+    "id": "13-amd-pcie-no-p2p",
+    "title": "Synthetic AMD: shared PCI tree, P2P unsupported",
+    "evidence": "synthetic",
+    "file": "fixtures/13-amd-pcie-no-p2p.json",
+    "diagram": "Shared PCIe switch \u2192 GPU0, GPU1\nP2P: unsupported",
+    "check": "Ancestry is not permission or a P2P capability getter."
+  },
+  {
+    "id": "14-intel-xe-link",
+    "title": "Synthetic Intel: Xe Link fabric-port identities",
+    "evidence": "synthetic",
+    "file": "fixtures/14-intel-xe-link.json",
+    "diagram": "Intel GPU0 \u21c4 2 Xe Link ports \u21c4 Intel GPU1",
+    "check": "Preserve fabricId/attachId/portNumber namespace; do not relabel Sysman state 1 as NVML state 1."
+  },
+  {
+    "id": "15-furiosa-topology",
+    "title": "Synthetic Furiosa: PCI topology and generic P2P access",
+    "evidence": "synthetic",
+    "file": "fixtures/15-furiosa-topology.json",
+    "diagram": "NPU0 \u21c4 Bridge relation \u21c4 NPU1",
+    "check": "Bridge describes a path relationship, not a direct proprietary link or independent read/write/atomic checks."
+  },
+  {
+    "id": "16-rebellions-distance",
+    "title": "Synthetic Rebellions: numeric distance matrix, PCI locality",
+    "evidence": "synthetic",
+    "file": "fixtures/16-rebellions-distance.json",
+    "diagram": "4 NPUs: off-diagonal reported distance = 4",
+    "check": "Store numeric distance as distance, not a guessed hop count, bandwidth, or P2P result."
+  },
+  {
+    "id": "17-tenstorrent-n300",
+    "title": "Tenstorrent official N300 topology fixture",
+    "evidence": "vendorFixture",
+    "file": "fixtures/17-tenstorrent-n300.json",
+    "diagram": "Board n300\n  PCIe-visible chip0 \u21c4 Ethernet 8\u21940, 9\u21941 \u21c4 chip1",
+    "check": "Two compute Devices share a board; only chip0 is MMIO-capable. No made-up PCI BDF for chip1."
+  },
+  {
+    "id": "18-live-apple-unified",
+    "title": "Local Metal: Apple GPU and shared host memory",
+    "evidence": "liveMeasurement",
+    "file": "fixtures/18-live-apple-unified.json",
+    "diagram": "CPU + Apple GPU \u2192 one host physical memory domain",
+    "check": "Only one physical RAM capacity; Metal working-set recommendation is not added as VRAM or treated as a per-tenant limit."
+  },
+  {
+    "id": "19-grace-c2c-partial",
+    "title": "Synthetic Grace-style C2C: known bundle, unresolved CPU endpoint",
+    "evidence": "synthetic",
+    "file": "fixtures/19-grace-c2c-partial.json",
+    "diagram": "GPU \u21c4 C2C bundle \u21c4 unresolved CPU\nCPU LPDDR \u2260 GPU HBM",
+    "check": "C2C does not turn distinct physical memory pools into Apple-style unified backing; unknown endpoint blocks readiness."
+  },
+  {
+    "id": "20-mig-shared-bdf",
+    "title": "Synthetic MIG: parent GPU and partitions share one PCI BDF",
+    "evidence": "synthetic",
+    "file": "fixtures/20-mig-shared-bdf.json",
+    "diagram": "GPU0 / PCI 01:00.0\n \u251c\u2500 slice0 / same BDF\n \u2514\u2500 slice1 / same BDF",
+    "check": "BDF is a location, not unique Device identity; do not duplicate the physical PCIe link or HBM pool."
+  }
+]

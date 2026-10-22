@@ -1,0 +1,401 @@
+{
+  "id": "12-amd-xgmi-and-modes",
+  "title": "Synthetic AMD: device-pair xGMI facts and independent partition modes",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [
+      "https://github.com/ROCm/amdsmi/blob/amd-staging/include/amd_smi/amdsmi.h"
+    ],
+    "notes": [
+      "API-shaped synthetic values, not tested on an AMD host. No per-port xGMI mapping claimed."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "amd": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "amd",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:01:00.0"
+                ],
+                "hostNumaNodes": [
+                  0
+                ],
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g1",
+                "kind": "gpu",
+                "vendor": "amd",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:02:00.0"
+                ],
+                "hostNumaNodes": [
+                  1
+                ],
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [
+              {
+                "api": "amdsmi_topo_get_link_type",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "amd",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "amd",
+                    "id": "g1"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "id": "g0-g1",
+                      "technology": "xgmi",
+                      "scope": "devicePair",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "amd",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": null,
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "amd",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": null,
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": 1,
+                      "state": null,
+                      "rates": []
+                    },
+                    {
+                      "id": "g1-g0",
+                      "technology": "xgmi",
+                      "scope": "devicePair",
+                      "local": {
+                        "node": {
+                          "kind": "device",
+                          "source": "amd",
+                          "id": "g1"
+                        },
+                        "identifiers": [],
+                        "port": null,
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "remote": {
+                        "node": {
+                          "kind": "device",
+                          "source": "amd",
+                          "id": "g0"
+                        },
+                        "identifiers": [],
+                        "port": null,
+                        "reportedType": null,
+                        "scope": "host"
+                      },
+                      "version": null,
+                      "reportedLinkCount": null,
+                      "reportedHopCount": 1,
+                      "state": null,
+                      "rates": []
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "peers": [],
+            "memoryRelations": [],
+            "partitioning": [
+              {
+                "api": "amdgpu partition sysfs",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "amd",
+                    "id": "g0"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "type": "amd",
+                      "device": {
+                        "kind": "device",
+                        "source": "amd",
+                        "id": "g0"
+                      },
+                      "computeModes": [
+                        "SPX",
+                        "CPX"
+                      ],
+                      "memoryModes": [
+                        "NPS1",
+                        "NPS4"
+                      ],
+                      "currentComputeMode": "SPX",
+                      "currentMemoryMode": "NPS1"
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "fabric": []
+          }
+        }
+      },
+      "pci": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "pci",
+          "data": [
+            {
+              "address": "0000:00:01.0",
+              "parentAddress": null,
+              "classCode": "0x060400",
+              "expressType": 4,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:01:00.0",
+              "parentAddress": "0000:00:01.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:00:02.0",
+              "parentAddress": null,
+              "classCode": "0x060400",
+              "expressType": 4,
+              "numaNode": 1,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:02:00.0",
+              "parentAddress": "0000:00:02.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 1,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {
+      "pci": {
+        "observedAt": "1800000000",
+        "quality": "complete",
+        "issues": [],
+        "data": [
+          {
+            "id": "0000:00:01.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:01:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:00:02.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:02:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "18-live-apple-unified",
+  "title": "Local Metal: Apple GPU and shared host memory",
+  "evidence": {
+    "kind": "liveMeasurement",
+    "references": [
+      "evidence/metal.json",
+      "https://developer.apple.com/documentation/metal/mtldevice/hasunifiedmemory"
+    ],
+    "notes": [
+      "Actual read-only local Metal query. Registry ID is boot-scoped. Recommended working set and max buffer length are not reservations or hardware slices."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "memory": {
+        "scope": {
+          "kind": "apiVisible",
+          "targets": []
+        },
+        "observedAt": "1792646685",
+        "lastSuccessAt": "1792646685",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "memory",
+          "data": {
+            "osTotalBytes": null,
+            "cgroupLimitBytes": null,
+            "hugePageBytes": null,
+            "dimms": [],
+            "eccControllers": [],
+            "domains": [
+              {
+                "id": "host-memory",
+                "physicalBytes": "34359738368",
+                "kind": "hostPhysical",
+                "reportedBytes": null,
+                "consumers": [],
+                "relationship": "unresolved",
+                "enforcement": "unknown"
+              }
+            ]
+          }
+        }
+      },
+      "apple": {
+        "scope": {
+          "kind": "apiVisible",
+          "targets": []
+        },
+        "observedAt": "1792646685",
+        "lastSuccessAt": "1792646685",
+        "retained": false,
+        "quality": "partial",
+        "issues": [
+          {
+            "field": "partitioning",
+            "code": "nested_query_unavailable"
+          }
+        ],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "apple",
+                "name": "Apple M5",
+                "identifiers": [
+                  {
+                    "namespace": "metal.registryId",
+                    "value": "4294968463",
+                    "scope": "boot"
+                  }
+                ],
+                "parent": null,
+                "pciAddresses": null,
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [
+                  {
+                    "namespace": "metal.hasUnifiedMemory",
+                    "value": true
+                  },
+                  {
+                    "namespace": "metal.recommendedMaxWorkingSetSize",
+                    "value": "26800603136"
+                  },
+                  {
+                    "namespace": "metal.maxBufferLength",
+                    "value": "20100448256"
+                  }
+                ],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [],
+            "peers": [],
+            "memoryRelations": [
+              {
+                "api": "Metal.hasUnifiedMemory",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "apple",
+                    "id": "g0"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "device": {
+                        "kind": "device",
+                        "source": "apple",
+                        "id": "g0"
+                      },
+                      "domain": {
+                        "kind": "memory",
+                        "id": "host-memory"
+                      },
+                      "relationship": "sharedWithHost",
+                      "reportedBytes": null
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "partitioning": [
+              {
+                "api": "Metal public partition capabilities",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "apple",
+                    "id": "g0"
+                  }
+                ],
+                "enumeration": "unknown",
+                "result": {
+                  "quality": "unavailable",
+                  "data": null,
+                  "issues": [
+                    {
+                      "field": "partitioning",
+                      "code": "not_collected_no_hardware_slice_claim"
+                    }
+                  ]
+                }
+              }
+            ],
+            "fabric": []
+          }
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {}
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "id": "20-mig-shared-bdf",
+  "title": "Synthetic MIG: parent GPU and partitions share one PCI BDF",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [
+      "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/"
+    ],
+    "notes": [
+      "Synthetic profile/resource values, not a certified SKU profile. MIG is not automatically full-GPU VM passthrough."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "nvidia": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "gpu",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:01:00.0"
+                ],
+                "hostNumaNodes": [
+                  0
+                ],
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "slice0",
+                "kind": "partition",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [
+                  {
+                    "namespace": "nvml.migUuid",
+                    "value": "mock-mig-0",
+                    "scope": "driver"
+                  }
+                ],
+                "parent": {
+                  "kind": "device",
+                  "source": "nvidia",
+                  "id": "g0"
+                },
+                "pciAddresses": [
+                  "0000:01:00.0"
+                ],
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "slice1",
+                "kind": "partition",
+                "vendor": "nvidia",
+                "name": null,
+                "identifiers": [
+                  {
+                    "namespace": "nvml.migUuid",
+                    "value": "mock-mig-1",
+                    "scope": "driver"
+                  }
+                ],
+                "parent": {
+                  "kind": "device",
+                  "source": "nvidia",
+                  "id": "g0"
+                },
+                "pciAddresses": [
+                  "0000:01:00.0"
+                ],
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [],
+            "peers": [],
+            "memoryRelations": [
+              {
+                "api": "synthetic MIG memory binding",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "slice0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "slice1"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "device": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "slice0"
+                      },
+                      "domain": {
+                        "kind": "memory",
+                        "id": "hbm"
+                      },
+                      "relationship": "partitionOf",
+                      "reportedBytes": null
+                    },
+                    {
+                      "device": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "slice1"
+                      },
+                      "domain": {
+                        "kind": "memory",
+                        "id": "hbm"
+                      },
+                      "relationship": "partitionOf",
+                      "reportedBytes": null
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "partitioning": [
+              {
+                "api": "NVML MIG profiles/instances",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "nvidia",
+                    "id": "g0"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "type": "nvidiaMig",
+                      "device": {
+                        "kind": "device",
+                        "source": "nvidia",
+                        "id": "g0"
+                      },
+                      "current": true,
+                      "pending": true,
+                      "profiles": [
+                        {
+                          "scope": {
+                            "type": "gpuInstance"
+                          },
+                          "id": 0,
+                          "sliceCount": 1,
+                          "memorySizeMegabytes": null,
+                          "multiprocessorCount": null
+                        }
+                      ],
+                      "instances": [
+                        {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "slice0"
+                        },
+                        {
+                          "kind": "device",
+                          "source": "nvidia",
+                          "id": "slice1"
+                        }
+                      ]
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "fabric": []
+          }
+        }
+      },
+      "pci": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "pci",
+          "data": [
+            {
+              "address": "0000:00:01.0",
+              "parentAddress": null,
+              "classCode": "0x060400",
+              "expressType": 4,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:01:00.0",
+              "parentAddress": "0000:00:01.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            }
+          ]
+        }
+      },
+      "memory": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "memory",
+          "data": {
+            "osTotalBytes": null,
+            "cgroupLimitBytes": null,
+            "hugePageBytes": null,
+            "dimms": [],
+            "eccControllers": [],
+            "domains": [
+              {
+                "id": "hbm",
+                "physicalBytes": "85899345920",
+                "kind": "hbm",
+                "reportedBytes": null,
+                "consumers": [],
+                "relationship": "unresolved",
+                "enforcement": "unknown"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {
+      "pci": {
+        "observedAt": "1800000000",
+        "quality": "complete",
+        "issues": [],
+        "data": [
+          {
+            "id": "0000:00:01.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:01:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

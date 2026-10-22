@@ -1,0 +1,404 @@
+{
+  "id": "15-furiosa-topology",
+  "title": "Synthetic Furiosa: PCI topology and generic P2P access",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [
+      "https://developer.furiosa.ai/latest/en/device_management/system_management_interface/furiosa_smi_lib.html"
+    ],
+    "notes": []
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "furiosa": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "npu",
+                "vendor": "furiosa",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:03:00.0"
+                ],
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g1",
+                "kind": "npu",
+                "vendor": "furiosa",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:04:00.0"
+                ],
+                "hostNumaNodes": null,
+                "cpuAffinity": null,
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [],
+            "peers": [
+              {
+                "api": "Furiosa SMI Topology",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "furiosa",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "furiosa",
+                    "id": "g1"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "furiosa",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "furiosa",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": {
+                        "status": "supported",
+                        "reported": null
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "furiosa.topology.linkType",
+                        "value": "Bridge"
+                      },
+                      "distance": null
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "furiosa",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "furiosa",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": {
+                        "status": "supported",
+                        "reported": null
+                      },
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "furiosa.topology.linkType",
+                        "value": "Bridge"
+                      },
+                      "distance": null
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      },
+      "pci": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "pci",
+          "data": [
+            {
+              "address": "0000:00:01.0",
+              "parentAddress": null,
+              "classCode": "0x060400",
+              "expressType": 4,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:01:00.0",
+              "parentAddress": "0000:00:01.0",
+              "classCode": "0x060400",
+              "expressType": 5,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:02:00.0",
+              "parentAddress": "0000:01:00.0",
+              "classCode": "0x060400",
+              "expressType": 6,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:03:00.0",
+              "parentAddress": "0000:02:00.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:02:01.0",
+              "parentAddress": "0000:01:00.0",
+              "classCode": "0x060400",
+              "expressType": 6,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:04:00.0",
+              "parentAddress": "0000:02:01.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {
+      "pci": {
+        "observedAt": "1800000000",
+        "quality": "complete",
+        "issues": [],
+        "data": [
+          {
+            "id": "0000:00:01.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:01:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:02:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:03:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:02:01.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:04:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

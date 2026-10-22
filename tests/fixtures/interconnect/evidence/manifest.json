@@ -1,0 +1,37 @@
+[
+  {
+    "file": "h200-published.txt",
+    "reference": "https://github.com/vllm-project/vllm/issues/48823",
+    "sha256": "67d1aef86ba2b1ebaa7781fb628a866f1f7d54b2731f0091a4fd3a16cefbae40"
+  },
+  {
+    "file": "metal.json",
+    "reference": "Local read-only Metal.MTLDevice and ProcessInfo query",
+    "sha256": "138c15af736e6de68363372a361ef975b129f46d58f7a0ca66da55318032c2c6"
+  },
+  {
+    "file": "tt-n300.yaml",
+    "reference": "https://github.com/tenstorrent/tt-umd/blob/main/tests/cluster_descriptor_examples/wormhole_N300.yaml",
+    "sha256": "2434d8e60fd2777704652db42fd00ffe57436aef9bc6751919beb4cde7de8b08"
+  },
+  {
+    "file": "vast-3090.txt",
+    "reference": "Archived Vast owned instance 56744343 (destroyed)",
+    "sha256": "5a2ededd67e151f74c028f7611c30d8cdcfc1658ae8c2d46bd2733d59c47cc14"
+  },
+  {
+    "file": "vast-a100.txt",
+    "reference": "Archived Vast owned instance 56744205 (destroyed)",
+    "sha256": "9f0f5373c845bd605cc6a11aba976658e0c016aaa76f93fec70e8830115c3842"
+  },
+  {
+    "file": "vast-titan-xp.txt",
+    "reference": "Vast offer 48369187 / machine 31459 / owned instance 57164503 (destroyed)",
+    "sha256": "3064fe509dd7e12452cb310da772de2586fe6410d78599ff4b63fb7db35866ec"
+  },
+  {
+    "file": "nvml-c2c-fields.txt",
+    "reference": "https://raw.githubusercontent.com/NVIDIA/go-nvml/main/pkg/nvml/nvml.h",
+    "sha256": "199f1803ab46b70d5aac7d9f18229dc4708b7c6021325469ab23c16f50097b8b"
+  }
+]

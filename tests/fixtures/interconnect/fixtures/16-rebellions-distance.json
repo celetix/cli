@@ -1,0 +1,840 @@
+{
+  "id": "16-rebellions-distance",
+  "title": "Synthetic Rebellions: numeric distance matrix, PCI locality",
+  "evidence": {
+    "kind": "synthetic",
+    "references": [
+      "https://docs.rbln.ai/latest/software/system_management/management_tools/rbln_smi.html"
+    ],
+    "notes": [
+      "Distance 4 follows a documentation example, not four PCIe hops. No peer capability result was supplied."
+    ]
+  },
+  "profile": {
+    "version": 1,
+    "bootId": null,
+    "sections": {
+      "rebellions": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "devices",
+          "data": {
+            "devices": [
+              {
+                "id": "g0",
+                "kind": "npu",
+                "vendor": "rebellions",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:03:00.0"
+                ],
+                "hostNumaNodes": [
+                  0
+                ],
+                "cpuAffinity": "0-15",
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g1",
+                "kind": "npu",
+                "vendor": "rebellions",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:04:00.0"
+                ],
+                "hostNumaNodes": [
+                  0
+                ],
+                "cpuAffinity": "0-15",
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g2",
+                "kind": "npu",
+                "vendor": "rebellions",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:05:00.0"
+                ],
+                "hostNumaNodes": [
+                  0
+                ],
+                "cpuAffinity": "0-15",
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              },
+              {
+                "id": "g3",
+                "kind": "npu",
+                "vendor": "rebellions",
+                "name": null,
+                "identifiers": [],
+                "parent": null,
+                "pciAddresses": [
+                  "0000:06:00.0"
+                ],
+                "hostNumaNodes": [
+                  0
+                ],
+                "cpuAffinity": "0-15",
+                "properties": [],
+                "architecture": null,
+                "driverVersion": null,
+                "firmwareVersion": null,
+                "vbiosVersion": null,
+                "boardPartNumber": null,
+                "reportedMemoryBytes": null,
+                "computeCapability": null,
+                "computeUnits": null,
+                "computeUnitKind": null,
+                "memoryBusBits": null,
+                "maximumGraphicsMhz": null,
+                "maximumMemoryMhz": null,
+                "defaultPowerMw": null,
+                "minimumPowerMw": null,
+                "maximumPowerMw": null,
+                "eccCurrent": null,
+                "eccPending": null,
+                "migCurrent": null,
+                "migPending": null,
+                "displayActive": null,
+                "multiGpuBoard": null,
+                "boardId": null,
+                "identityKind": "",
+                "pciAddress": null,
+                "memoryKind": "",
+                "memoryRelationship": "",
+                "details": {}
+              }
+            ],
+            "links": [],
+            "peers": [
+              {
+                "api": "rbln-smi --topo",
+                "apiVersion": null,
+                "targets": [
+                  {
+                    "kind": "device",
+                    "source": "rebellions",
+                    "id": "g0"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "rebellions",
+                    "id": "g1"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "rebellions",
+                    "id": "g2"
+                  },
+                  {
+                    "kind": "device",
+                    "source": "rebellions",
+                    "id": "g3"
+                  }
+                ],
+                "enumeration": "complete",
+                "result": {
+                  "quality": "complete",
+                  "data": [
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g0"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g1"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g2"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g3"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g0"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g1"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    },
+                    {
+                      "from": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g3"
+                      },
+                      "to": {
+                        "kind": "device",
+                        "source": "rebellions",
+                        "id": "g2"
+                      },
+                      "transport": null,
+                      "access": null,
+                      "read": null,
+                      "write": null,
+                      "atomics": null,
+                      "relationship": {
+                        "namespace": "rbln.deviceDistance",
+                        "value": 4
+                      },
+                      "distance": "4"
+                    }
+                  ],
+                  "issues": []
+                }
+              }
+            ],
+            "memoryRelations": [],
+            "partitioning": [],
+            "fabric": []
+          }
+        }
+      },
+      "pci": {
+        "scope": {
+          "kind": "host",
+          "targets": []
+        },
+        "observedAt": "1800000000",
+        "lastSuccessAt": "1800000000",
+        "retained": false,
+        "quality": "complete",
+        "issues": [],
+        "lastGood": {
+          "kind": "pci",
+          "data": [
+            {
+              "address": "0000:00:01.0",
+              "parentAddress": null,
+              "classCode": "0x060400",
+              "expressType": 4,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:01:00.0",
+              "parentAddress": "0000:00:01.0",
+              "classCode": "0x060400",
+              "expressType": 5,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:02:00.0",
+              "parentAddress": "0000:01:00.0",
+              "classCode": "0x060400",
+              "expressType": 6,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:03:00.0",
+              "parentAddress": "0000:02:00.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:02:01.0",
+              "parentAddress": "0000:01:00.0",
+              "classCode": "0x060400",
+              "expressType": 6,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:04:00.0",
+              "parentAddress": "0000:02:01.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:02:02.0",
+              "parentAddress": "0000:01:00.0",
+              "classCode": "0x060400",
+              "expressType": 6,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:05:00.0",
+              "parentAddress": "0000:02:02.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:02:03.0",
+              "parentAddress": "0000:01:00.0",
+              "classCode": "0x060400",
+              "expressType": 6,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            },
+            {
+              "address": "0000:06:00.0",
+              "parentAddress": "0000:02:03.0",
+              "classCode": "0x030200",
+              "expressType": 0,
+              "numaNode": 0,
+              "iommuGroup": null,
+              "maximumLinkSpeed": "16.0 GT/s PCIe",
+              "maximumLinkWidth": 16,
+              "resetMethods": null,
+              "vendorId": null,
+              "deviceId": null,
+              "subsystemVendorId": null,
+              "subsystemDeviceId": null,
+              "driver": null,
+              "sriovTotalVfs": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "observation": {
+    "bootId": null,
+    "sections": {
+      "pci": {
+        "observedAt": "1800000000",
+        "quality": "complete",
+        "issues": [],
+        "data": [
+          {
+            "id": "0000:00:01.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:01:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:02:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:03:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:02:01.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:04:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:02:02.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:05:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:02:03.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          },
+          {
+            "id": "0000:06:00.0",
+            "values": {
+              "linkSpeed": {
+                "kind": "state",
+                "value": "16.0 GT/s PCIe"
+              },
+              "linkWidth": {
+                "kind": "quantity",
+                "value": "16"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

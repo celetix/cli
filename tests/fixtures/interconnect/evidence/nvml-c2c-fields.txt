@@ -1,0 +1,6 @@
+Source: https://raw.githubusercontent.com/NVIDIA/go-nvml/main/pkg/nvml/nvml.h
+Full header SHA256: c5de65a896402f4770b14e12128016ff974104b569ac08b4ba2aee8e66f5d9bf
+
+#define NVML_FI_DEV_C2C_LINK_COUNT                    170 //!< Number of C2C Links present on the device
+#define NVML_FI_DEV_C2C_LINK_GET_STATUS               171 //!< C2C Link Status 0=INACTIVE 1=ACTIVE
+#define NVML_FI_DEV_C2C_LINK_GET_MAX_BW               172 //!< C2C Link Speed in MBps for active links

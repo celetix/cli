@@ -1,0 +1,14 @@
+{
+  "vast-titan-xp.txt": {
+    "probeStartedAt": "1792646654",
+    "note": "local probe start, not a per-field hardware timestamp"
+  },
+  "vast-a100.txt": {
+    "probeStartedAt": "1792421360",
+    "note": "local probe start, not a per-field hardware timestamp"
+  },
+  "vast-3090.txt": {
+    "probeStartedAt": "1792421433",
+    "note": "local probe start, not a per-field hardware timestamp"
+  }
+}

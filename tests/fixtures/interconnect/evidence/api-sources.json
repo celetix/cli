@@ -1,0 +1,79 @@
+[
+  {
+    "name": "vendor-intel-sysman",
+    "url": "https://raw.githubusercontent.com/oneapi-src/level-zero/master/include/zes_api.h",
+    "final": "https://raw.githubusercontent.com/oneapi-src/level-zero/master/include/zes_api.h",
+    "bytes": 615098,
+    "sha256": "569df31bd158aa479af53c604bc778b41c61e249ad841ea9e977525898991bc4"
+  },
+  {
+    "name": "vendor-amdsmi-header",
+    "url": "https://raw.githubusercontent.com/ROCm/amdsmi/amd-staging/include/amd_smi/amdsmi.h",
+    "final": "https://raw.githubusercontent.com/ROCm/amdsmi/amd-staging/include/amd_smi/amdsmi.h",
+    "bytes": 298549,
+    "sha256": "50711508d335b7efe9828ee0199d16d9ef8c0959b7e76981e9fc97a0b7db1bf2"
+  },
+  {
+    "name": "vendor-furiosa-smi-lib",
+    "url": "https://developer.furiosa.ai/latest/en/device_management/system_management_interface/furiosa_smi_lib.html",
+    "final": "https://developer.furiosa.ai/latest/en/device_management/system_management_interface/furiosa_smi_lib.html",
+    "bytes": 33962,
+    "sha256": "cfac9f0c0e0de97377b7ad474ddde3e077fba7d09c7413d7d5e6a767598b400c"
+  },
+  {
+    "name": "vendor-furiosa-smi",
+    "url": "https://developer.furiosa.ai/latest/en/device_management/system_management_interface/furiosa_smi_cli.html",
+    "final": "https://developer.furiosa.ai/latest/en/device_management/system_management_interface/furiosa_smi_cli.html",
+    "bytes": 67995,
+    "sha256": "4aa1923fc7b701c9fdc1fa64cb0a3aa8c5c8da3a314ed073951f7f70ec164752"
+  },
+  {
+    "name": "vendor-rbln-smi",
+    "url": "https://docs.rbln.ai/latest/software/system_management/management_tools/rbln_smi.html",
+    "final": "https://docs.rbln.ai/latest/software/system_management/management_tools/rbln_smi.html",
+    "bytes": 218105,
+    "sha256": "87191b05a7edaeff8ccfca56375dd9e7a6b6b5b712692261fe3e8959f087aa5d"
+  },
+  {
+    "name": "vendor-rbln-smd",
+    "url": "https://docs.rbln.ai/latest/software/system_management/management_tools/rsmd.html",
+    "final": "https://docs.rbln.ai/latest/software/system_management/management_tools/rsmd.html",
+    "bytes": 237129,
+    "sha256": "5ed70d2fb65aa49afd6dd39090e83dab001b4b696dd49ec2b68efbca1edf0736"
+  },
+  {
+    "name": "vendor-tt-cluster-schema",
+    "url": "https://raw.githubusercontent.com/tenstorrent/tt-umd/main/docs/yaml_schemas/cluster_descriptor.yaml",
+    "final": "https://raw.githubusercontent.com/tenstorrent/tt-umd/main/docs/yaml_schemas/cluster_descriptor.yaml",
+    "bytes": 8412,
+    "sha256": "bfa68197cad520919401057d172fac1d2b5f75052342d319d91eb1148a0c2e49"
+  },
+  {
+    "name": "vendor-tt-cluster-header",
+    "url": "https://raw.githubusercontent.com/tenstorrent/tt-umd/main/tt-umd/api/tt-umd/cluster_descriptor.hpp",
+    "final": "https://raw.githubusercontent.com/tenstorrent/tt-umd/main/tt-umd/api/tt-umd/cluster_descriptor.hpp",
+    "bytes": 16238,
+    "sha256": "676f5ed96a7950e52fc523433425f4a1a3ea57de2983fb8295315e47b4803302"
+  },
+  {
+    "name": "vendor-tt-discovery-options",
+    "url": "https://raw.githubusercontent.com/tenstorrent/tt-umd/main/tt-umd/api/tt-umd/topology/topology_discovery_options.hpp",
+    "final": "https://raw.githubusercontent.com/tenstorrent/tt-umd/main/tt-umd/api/tt-umd/topology/topology_discovery_options.hpp",
+    "bytes": 5460,
+    "sha256": "7acf2e58a239c1dcc05128c88bf3cd046ec962becb47ab5dd471205a12386ae2"
+  },
+  {
+    "name": "vendor-apple-unified",
+    "url": "https://developer.apple.com/tutorials/data/documentation/metal/mtldevice/hasunifiedmemory.json",
+    "final": "https://developer.apple.com/tutorials/data/documentation/metal/mtldevice/hasunifiedmemory.json",
+    "bytes": 13218,
+    "sha256": "8e4de0e2c75b5c7813b33252eddab3e3b7ce81000c7fc8ea514d2f981959f648"
+  },
+  {
+    "name": "dgx-gb200-hardware",
+    "url": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html",
+    "final": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html",
+    "bytes": 33529,
+    "sha256": "97dbc45676abec7422faf8573335a6795bc46931759efce45269f9b4c418957b"
+  }
+]
