@@ -3,10 +3,12 @@ use crate::compute::service;
 use anyhow::Result;
 
 pub mod compute;
+pub mod inference;
 
 pub async fn run(command: Command) -> Result<u8> {
     match command {
         Command::Compute { command } => compute::run(command).await,
+        Command::Inference { command } => inference::run(command).await,
         Command::Enroll(args) => compute::run(ComputeCommand::Enroll(args)).await,
         Command::Unenroll(args) => compute::run(ComputeCommand::Unenroll(args)).await,
         Command::Daemon(args) => compute::run(ComputeCommand::Daemon(args)).await,
